@@ -1,0 +1,5 @@
+# Build directory
+build/
+
+# Compile commands (symlink to build/)
+compile_commands.json
